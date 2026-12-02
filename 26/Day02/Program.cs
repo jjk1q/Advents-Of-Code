@@ -50,5 +50,3 @@ int check_char(int from, char to)// Part1
         }
     }
     return rValue;
-}
-System.Console.WriteLine(sum);
