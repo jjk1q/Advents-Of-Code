@@ -15,7 +15,7 @@ while (c.Count > 0)
     int max = 0;
     foreach(char line in c)
     {
-        if(Bla(position, line) > max)
+        if(check_char(position, line) > max)
         {
             max = check_char(position,line);
             best = line;
