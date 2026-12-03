@@ -1,0 +1,17 @@
+/home/jjklq/dev/aoc/25/02/bin/Debug/net10.0/02
+/home/jjklq/dev/aoc/25/02/bin/Debug/net10.0/02.deps.json
+/home/jjklq/dev/aoc/25/02/bin/Debug/net10.0/02.runtimeconfig.json
+/home/jjklq/dev/aoc/25/02/bin/Debug/net10.0/02.dll
+/home/jjklq/dev/aoc/25/02/bin/Debug/net10.0/02.pdb
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.GeneratedMSBuildEditorConfig.editorconfig
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.AssemblyInfoInputs.cache
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.AssemblyInfo.cs
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.csproj.CoreCompileInputs.cache
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.sourcelink.json
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.dll
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/refint/02.dll
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.pdb
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/02.genruntimeconfig.cache
+/home/jjklq/dev/aoc/25/02/obj/Debug/net10.0/ref/02.dll
+/home/jjklq/dev/aoc/25/02/bin/Debug/net10.0/test.txt
+/home/jjklq/dev/aoc/25/02/bin/Debug/net10.0/input.txt

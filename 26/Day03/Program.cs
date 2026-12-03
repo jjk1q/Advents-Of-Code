@@ -1,6 +1,4 @@
-﻿using System.Xml;
-
-string[] lines = File.ReadAllLines("input.txt");
+﻿string[] lines = File.ReadAllLines("input.txt");
 
 List<(int, int)> trees = new List<(int, int)>();
 

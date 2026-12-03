@@ -1,0 +1,17 @@
+/home/jjklq/dev/aoc/24/Day04/bin/Debug/net10.0/Day04
+/home/jjklq/dev/aoc/24/Day04/bin/Debug/net10.0/Day04.deps.json
+/home/jjklq/dev/aoc/24/Day04/bin/Debug/net10.0/Day04.runtimeconfig.json
+/home/jjklq/dev/aoc/24/Day04/bin/Debug/net10.0/Day04.dll
+/home/jjklq/dev/aoc/24/Day04/bin/Debug/net10.0/Day04.pdb
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.GeneratedMSBuildEditorConfig.editorconfig
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.AssemblyInfoInputs.cache
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.AssemblyInfo.cs
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.csproj.CoreCompileInputs.cache
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.sourcelink.json
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.dll
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/refint/Day04.dll
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.pdb
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/Day04.genruntimeconfig.cache
+/home/jjklq/dev/aoc/24/Day04/obj/Debug/net10.0/ref/Day04.dll
+/home/jjklq/dev/aoc/24/Day04/bin/Debug/net10.0/test.txt
+/home/jjklq/dev/aoc/24/Day04/bin/Debug/net10.0/input.txt
