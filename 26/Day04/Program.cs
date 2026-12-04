@@ -1,5 +1,5 @@
 ﻿int sum = 0;
-string burmalda = "";
+
 //part 1 string[] lines = File read all lines;
 string line = string.Concat(File.ReadAllLines("input.txt"));
 //part1 foreach(string line in lines) 
