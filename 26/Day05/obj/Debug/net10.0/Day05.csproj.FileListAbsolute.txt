@@ -1,0 +1,16 @@
+/home/jjklq/dev/aoc/26/Day05/bin/Debug/net10.0/test.txt
+/home/jjklq/dev/aoc/26/Day05/bin/Debug/net10.0/Day05
+/home/jjklq/dev/aoc/26/Day05/bin/Debug/net10.0/Day05.deps.json
+/home/jjklq/dev/aoc/26/Day05/bin/Debug/net10.0/Day05.runtimeconfig.json
+/home/jjklq/dev/aoc/26/Day05/bin/Debug/net10.0/Day05.dll
+/home/jjklq/dev/aoc/26/Day05/bin/Debug/net10.0/Day05.pdb
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.GeneratedMSBuildEditorConfig.editorconfig
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.AssemblyInfoInputs.cache
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.AssemblyInfo.cs
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.csproj.CoreCompileInputs.cache
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.sourcelink.json
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.dll
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/refint/Day05.dll
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.pdb
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/Day05.genruntimeconfig.cache
+/home/jjklq/dev/aoc/26/Day05/obj/Debug/net10.0/ref/Day05.dll
